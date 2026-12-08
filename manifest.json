@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.oosnoxxoo.nothing-ear",
+  "name": "Nothing Ear Battery",
+  "version": "1.0.0",
+  "author": "oOSnoxXOo",
+  "license": "MIT",
+  "description": "Battery of the left earbud, right earbud and case of Nothing Ear (3) and other Nothing / CMF buds in the Omarchy bar, with a detail popup and a low-battery notification.",
+  "keywords": [
+    "nothing",
+    "ear",
+    "earbuds",
+    "battery",
+    "bluetooth",
+    "headphones"
+  ],
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Nothing Ear Battery",
+    "description": "L / R / Case battery of your Nothing earbuds",
+    "category": "Info",
+    "aliases": [
+      "nothing",
+      "ear",
+      "earbuds",
+      "buds",
+      "headphones battery"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "refreshIntervalSec": 60,
+      "hideWhenDisconnected": true,
+      "showCase": true,
+      "mac": "",
+      "channel": 15,
+      "notifyLow": true,
+      "lowThreshold": 15
+    },
+    "schema": [
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Refresh interval (seconds)",
+        "min": 15,
+        "max": 900,
+        "step": 5,
+        "defaultValue": 60
+      },
+      {
+        "key": "hideWhenDisconnected",
+        "type": "boolean",
+        "label": "Hide when the earbuds are not connected",
+        "defaultValue": true
+      },
+      {
+        "key": "showCase",
+        "type": "boolean",
+        "label": "Show the case battery",
+        "defaultValue": true
+      },
+      {
+        "key": "mac",
+        "type": "string",
+        "label": "Bluetooth address (empty = auto-detect)",
+        "defaultValue": ""
+      },
+      {
+        "key": "channel",
+        "type": "integer",
+        "label": "RFCOMM channel (Ear (3) = 15)",
+        "min": 1,
+        "max": 30,
+        "step": 1,
+        "defaultValue": 15
+      },
+      {
+        "key": "notifyLow",
+        "type": "boolean",
+        "label": "Notify when an earbud drops below the threshold",
+        "defaultValue": true
+      },
+      {
+        "key": "lowThreshold",
+        "type": "integer",
+        "label": "Low battery threshold (%)",
+        "min": 5,
+        "max": 50,
+        "step": 5,
+        "defaultValue": 15
+      }
+    ]
+  },
+  "homepage": "https://github.com/oOSnoxXOo/omarchy-nothing-ear"
+}
