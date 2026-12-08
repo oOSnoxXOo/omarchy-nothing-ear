@@ -3,9 +3,11 @@
 An Omarchy bar widget that shows the battery of your **left earbud, right earbud and
 charging case** for Nothing Ear (3) and other Nothing / CMF earbuds.
 
-```
-󰋋 L 60  R 20  C 85
-```
+![Nothing Ear battery in the Omarchy bar with the popup open](preview.png)
+
+| Bar | Popup |
+|---|---|
+| ![Bar widget](screenshot-bar.png) | ![Battery popup](screenshot-popup.png) |
 
 - Separate levels for left, right and case, with `⚡` while charging
 - Turns red below a configurable threshold (default 15 %)
