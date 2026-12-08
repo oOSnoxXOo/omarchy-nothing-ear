@@ -1,4 +1,4 @@
-# Nothing Ear Battery for Omarchy
+# Nothing Ear [3] Battery for Omarchy
 
 An Omarchy bar widget that shows the battery of your **left earbud, right earbud and
 charging case** for Nothing Ear (3) and other Nothing / CMF earbuds.

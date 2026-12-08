@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "io.github.oosnoxxoo.nothing-ear",
-  "name": "Nothing Ear Battery",
+  "name": "Nothing Ear [3] Battery for Omarchy",
   "version": "1.0.0",
   "author": "oOSnoxXOo",
   "license": "MIT",
@@ -21,7 +21,7 @@
     "barWidget": "BarWidget.qml"
   },
   "barWidget": {
-    "displayName": "Nothing Ear Battery",
+    "displayName": "Nothing Ear [3] Battery for Omarchy",
     "description": "L / R / Case battery of your Nothing earbuds",
     "category": "Info",
     "aliases": [
