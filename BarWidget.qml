@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 // Nothing Ear battery: "󰋋 L 80 R 75 C 60" in the bar.
@@ -175,7 +176,7 @@ BarWidget {
         anchors.verticalCenter: parent.verticalCenter
         textFormat: Text.PlainText
         text: root.connected ? "󰋋" : "󰟎"
-        color: root.connected && root.lowest <= root.lowThreshold ? Color.urgent : button.foreground
+        color: root.connected && root.lowest <= root.lowThreshold ? Commons.Color.urgent : button.foreground
         font.family: button.fontFamily
         font.pixelSize: button.fontSize
       }
@@ -185,7 +186,7 @@ BarWidget {
         visible: !root.vertical && root.label !== ""
         textFormat: Text.PlainText
         text: root.label
-        color: root.lowest <= root.lowThreshold ? Color.urgent : button.foreground
+        color: root.lowest <= root.lowThreshold ? Commons.Color.urgent : button.foreground
         font.family: button.fontFamily
         font.pixelSize: button.fontSize
       }
